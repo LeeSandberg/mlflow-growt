@@ -185,6 +185,8 @@ print(f"Reason: {decision.reason}")
 | NVIDIA TAO | [tao-growt-pipeline](https://github.com/LeeSandberg/tao-growt-pipeline) | `pip install growt-tao` |
 | AMD Quark | [quark-growt-wrapper](https://github.com/LeeSandberg/quark-growt-wrapper) | `pip install growt-quark` |
 | AMD vLLM | [vllm-growt-monitor](https://github.com/LeeSandberg/vllm-growt-monitor) | `pip install growt-vllm` |
+| HuggingFace | [growt-huggingface](https://github.com/LeeSandberg/growt-huggingface) | `pip install growt-huggingface` |
+| Weights & Biases | [growt-wandb](https://github.com/LeeSandberg/growt-wandb) | `pip install growt-wandb` |
 | Python client | [growt-client](https://github.com/LeeSandberg/growt-client) | `pip install growt-client` |
 
 [All plugins and pricing](https://transferoracle.ai/growt/plugins) · [API docs](https://transferoracle.ai/growt/docs) · [Free API key](https://transferoracle.ai/growt/account)
