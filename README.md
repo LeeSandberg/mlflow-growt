@@ -181,7 +181,7 @@ print(f"Reason: {decision.reason}")
 | NVIDIA ModelOpt | [modelopt-growt-wrapper](https://github.com/LeeSandberg/modelopt-growt-wrapper) | `pip install growt-modelopt` |
 | NVIDIA NeMo | [nemo-growt-callback](https://github.com/LeeSandberg/nemo-growt-callback) | `pip install growt-nemo` |
 | NVIDIA Triton | [triton-growt-backend](https://github.com/LeeSandberg/triton-growt-backend) | `pip install growt-triton` |
-| NVIDIA TensorRT | [tensorrt-growt-plugin](https://github.com/LeeSandberg/tensorrt-growt-plugin) | `pip install growt-tensorrt` |
+| NVIDIA TensorRT | [growt-trt-validator](https://github.com/LeeSandberg/growt-trt-validator) | `pip install growt-trt-validator` |
 | NVIDIA TAO | [tao-growt-pipeline](https://github.com/LeeSandberg/tao-growt-pipeline) | `pip install growt-tao` |
 | AMD Quark | [quark-growt-wrapper](https://github.com/LeeSandberg/quark-growt-wrapper) | `pip install growt-quark` |
 | AMD vLLM | [vllm-growt-monitor](https://github.com/LeeSandberg/vllm-growt-monitor) | `pip install growt-vllm` |
