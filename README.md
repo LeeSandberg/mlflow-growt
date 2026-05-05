@@ -174,25 +174,33 @@ print(f"Reason: {decision.reason}")
 
 ---
 
-## Ecosystem — other Growt plugins
+## All Growt Plugins
 
-| Tool | Plugin | Install |
-|------|--------|---------|
-| NVIDIA ModelOpt | [modelopt-growt-wrapper](https://github.com/LeeSandberg/modelopt-growt-wrapper) | `pip install growt-modelopt` |
-| NVIDIA NeMo | [nemo-growt-callback](https://github.com/LeeSandberg/nemo-growt-callback) | `pip install growt-nemo` |
-| NVIDIA Triton | [triton-growt-backend](https://github.com/LeeSandberg/triton-growt-backend) | `pip install growt-triton` |
-| NVIDIA TensorRT | [growt-trt-validator](https://github.com/LeeSandberg/growt-trt-validator) | `pip install growt-trt-validator` |
-| NVIDIA TAO | [tao-growt-pipeline](https://github.com/LeeSandberg/tao-growt-pipeline) | `pip install growt-tao` |
-| AMD Quark | [quark-growt-wrapper](https://github.com/LeeSandberg/quark-growt-wrapper) | `pip install growt-quark` |
-| AMD vLLM | [vllm-growt-monitor](https://github.com/LeeSandberg/vllm-growt-monitor) | `pip install growt-vllm` |
-| HuggingFace | [growt-huggingface](https://github.com/LeeSandberg/growt-huggingface) | `pip install growt-huggingface` |
-| Weights & Biases | [growt-wandb](https://github.com/LeeSandberg/growt-wandb) | `pip install growt-wandb` |
-| Python client | [growt-client](https://github.com/LeeSandberg/growt-client) | `pip install growt-client` |
+Open-source plugins and SDKs for the [Transfer Oracle](https://transferoracle.ai) structural AI auditing API.
+Plugin code is MPL-2.0; API access is commercial and requires an [API key](https://transferoracle.ai/growt/plugins).
 
-[All plugins and pricing](https://transferoracle.ai/growt/plugins) · [API docs](https://transferoracle.ai/growt/docs) · [Free API key](https://transferoracle.ai/growt/account)
+| Plugin | Platform | What it does |
+|--------|----------|-------------|
+| [growt-client](https://github.com/LeeSandberg/growt-client) | Core | Python client library |
+| [growt-modelopt](https://github.com/LeeSandberg/growt-modelopt) | NVIDIA | ModelOpt quantization audit |
+| [growt-quark](https://github.com/LeeSandberg/growt-quark) | AMD | Quark quantization audit |
+| [growt-nemo](https://github.com/LeeSandberg/growt-nemo) | NVIDIA | NeMo / PyTorch Lightning callback |
+| [growt-vllm](https://github.com/LeeSandberg/growt-vllm) | NVIDIA + AMD | vLLM inference monitor |
+| [growt-triton](https://github.com/LeeSandberg/growt-triton) | NVIDIA | Triton Inference Server monitor |
+| [growt-trt-validator](https://github.com/LeeSandberg/growt-trt-validator) | NVIDIA | TensorRT engine validator |
+| [growt-tao](https://github.com/LeeSandberg/growt-tao) | NVIDIA | TAO Toolkit pipeline |
+| [mlflow-growt](https://github.com/LeeSandberg/mlflow-growt) | MLflow | Evaluator + deployment gate |
+| [growt-huggingface](https://github.com/LeeSandberg/growt-huggingface) | HuggingFace | TrainerCallback + Model Card |
+| [growt-wandb](https://github.com/LeeSandberg/growt-wandb) | W&B | Callback + artifact + registry gate |
+| [growt-airflow](https://github.com/LeeSandberg/growt-airflow) | Airflow | Pre-deployment audit operator |
+| [growt-kubeflow](https://github.com/LeeSandberg/growt-kubeflow) | Kubeflow | Pipeline validation component |
+| [growt-kserve](https://github.com/LeeSandberg/growt-kserve) | KServe | Pre-serve validation transformer |
+| [growt-dagster](https://github.com/LeeSandberg/growt-dagster) | Dagster | Asset + resource for audit |
+| [growt-dvc](https://github.com/LeeSandberg/growt-dvc) | DVC | Pre-push model validation |
+| [growt-bentoml](https://github.com/LeeSandberg/growt-bentoml) | BentoML | Pre-serve validation hook |
+| [growt-argo](https://github.com/LeeSandberg/growt-argo) | Argo | Workflow validation template |
+| [growt-prefect](https://github.com/LeeSandberg/growt-prefect) | Prefect | Task + block for audit |
+| [growt-clearml](https://github.com/LeeSandberg/growt-clearml) | ClearML | Pipeline step + callback |
+| [growt-docker](https://github.com/LeeSandberg/growt-docker) | Docker/OCI | Audit metadata in containers |
 
----
-
-## License
-
-[MPL-2.0](LICENSE)
+**Links:** [API Docs](https://transferoracle.ai/growt/docs) · [Get API Key](https://transferoracle.ai/growt/plugins) · [LLM Benchmark](https://transferoracle.ai/growt/llm-benchmark) · [All Benchmarks](https://transferoracle.ai/benchmarks)
